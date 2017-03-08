@@ -4,9 +4,16 @@ Essentially, a service is some API that exposes methods through HTTP.
 
 A service must know how to handle his own execution, and it must know how to handle its own failures.
 
-When a service is started, it must know how to find a `consul` instance and register himself on that instance.
-When a service is shutdown, for any reasons, it must know how to unregister himself.
-When a service is shutdown, unless stopped, it must know that he has to restart in order to keep up and running.
+ - Given that we have a consul instance running:
+
+	- When a service is started, 
+		Then it must know how to find a `consul` instance and register himself on that instance.
+
+	- When a service is shutdown, for any reasons, 
+		Then it must know how to unregister himself from the `consul` instance.
+
+	- When a service is shutdown, unless stopped, 
+		Then it must know that he has to restart in order to keep up and running.
 
 ## How can I implement a service
 
@@ -35,6 +42,9 @@ Each service must always run only one process inside a container.
 
 ### Resiliency
 If a service process throws an error to the STDOUT, the container must restart. After some tries, if the service can't stop throwing errors and operate normally, the environment must understand that the service is down and it's better wait for manual repair, and stop trying to restart the container.
+
+### Try to follow Twelve Factor
+Follow the 12factor.net application manifesto. Create your service with scalability and flexibility in mind.
 
 ## Tips
 
