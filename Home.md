@@ -1,4 +1,4 @@
-# A Microservices Architecture Study
+# A Microservices Architecture
 
 _Simple gif showing how to setup project, run, and scale it:_
 
