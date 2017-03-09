@@ -2,7 +2,7 @@
 
 _Simple gif showing how to setup project, run, and scale it:_
 
-![Microservices Demo Gif](https://github.com/armand1m/microservices/blob/master/assets/microservices-demo.gif)
+![Microservices Demo Gif](https://github.com/armand1m/microservices/blob/master/.github/assets/microservices-demo.gif)
 
 ## Whats this and its goal
 
