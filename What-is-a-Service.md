@@ -51,6 +51,10 @@ Follow the 12factor.net application manifesto. Create your service with scalabil
 
 ## Tips
 
+### Create your service from the `microservice-barebone` project
+
+You can clone the project [armand1m/microservice-barebone](https://github.com/armand1m/microservice-barebone), re initialize the repository and use it to start developing your service.
+
 ### Use the compose utils project, if you don't know `docker-compose`.
 
 You can use the [armand1m/microservice-compose-utils](https://github.com/armand1m/microservices-compose-utils/) as 
