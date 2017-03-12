@@ -34,14 +34,17 @@ The project must `git submodule add` the [`armand1m/core-services`](https://gith
 
 You can `git submodule add` other services to help development too.
 
-### Faster Dockerfile
+### Make sure your Dockerfile layers are cacheable
 Every service has its own Docker image, so it good when the Dockerfile's are designed to cache as much as possible of its own layers, so it can rebuild images faster and keep a fast cycle of development and deployment.
 
-### 1 process per service
+### Keep always 1 process per service
 Each service must always run only one process inside a container.
 
 ### Resiliency
 If a service process throws an error to the STDOUT, the container must restart. After some tries, if the service can't stop throwing errors and operate normally, the environment must understand that the service is down and it's better wait for manual repair, and stop trying to restart the container.
+
+### Keep it stateless
+Stateless services are far more scalable than stateful services. Try to not persist any state in your service during runtime and you'll scale easily.
 
 ### Try to follow Twelve Factor
 Follow the 12factor.net application manifesto. Create your service with scalability and flexibility in mind.
